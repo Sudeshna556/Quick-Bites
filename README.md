@@ -17,8 +17,13 @@ MySQL Database
 Developed REST APIs using Spring Boot
 
 Implemented CRUD operations using JPA Repository
+
 Applied Dependency Injection and Constructor Injection
+
 Used Bean Validation for request validation
+
 Handled exceptions with proper HTTP status codes
+
 Integrated JWT-based authentication
+
 Designed scalable backend architecture
