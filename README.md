@@ -14,16 +14,16 @@ Hibernate/JPA
 MySQL Database
 
 # Learning Outcomes
-Developed REST APIs using Spring Boot
+- Developed REST APIs using Spring Boot
 
-Implemented CRUD operations using JPA Repository
+- Implemented CRUD operations using JPA Repository
 
-Applied Dependency Injection and Constructor Injection
+- Applied Dependency Injection and Constructor Injection
 
-Used Bean Validation for request validation
+- Used Bean Validation for request validation
 
-Handled exceptions with proper HTTP status codes
+- Handled exceptions with proper HTTP status codes
 
-Integrated JWT-based authentication
+- Integrated JWT-based authentication
 
-Designed scalable backend architecture
+- Designed scalable backend architecture
