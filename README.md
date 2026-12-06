@@ -27,3 +27,9 @@ MySQL Database
 - Integrated JWT-based authentication
 
 - Designed scalable backend architecture
+
+# Configuration
+
+Set `DB_PASSWORD` to the MySQL password and `JWT_SECRET` to a Base64-encoded
+32-byte signing key before starting the application. For example, generate a
+key with `openssl rand -base64 32`.
